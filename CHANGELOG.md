@@ -7,6 +7,21 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-11-25
+
+### Added
+
+- AI Telemetry contracts under `src/ai/`: `AI_JOB_STATUS`, `AI_OPERATION_TYPE`, `AiTokenUsage`, and `AiProcessingJobAttributes` for tracking MongoDB AI job runs and token consumption.
+- Observability & persistent error contracts under `src/observability/`: `ERROR_LOG_SOURCE`, `ERROR_LOG_SEVERITY`, `TRANSACTIONAL_MAILER_PROVIDER`, `ErrorLogContext`, `ErrorLogAttributes`, `ReportClientErrorPayload`, `ReportClientErrorResponse`, and `SendTransactionalEmailParams`.
+- User feedback & bug reporting contracts under `src/feedback/`: `FEEDBACK_CATEGORY`, `FEEDBACK_STATUS`, `FeedbackDiagnostics`, `FeedbackAttributes`, `CreateFeedbackPayload`, and `CreateFeedbackResponse`.
+- GDPR full account deletion contracts (`DeleteUserAccountRequest`, `DeleteUserAccountResponse`) and named Auth0 metadata types (`Auth0UserIdentity`, `Auth0UserMetadata`) under `src/user/`.
+
+### Changed
+
+- Extended `AiClassifyEmailResult`, `AiSummarizeThreadResult`, `AiSuggestedRepliesResult`, and `AIProcessingJobResult` with optional `tokenUsage` and `modelName` telemetry fields.
+- Replaced `Record<string, unknown>` and inline object signatures in `UserDetailsObject` and `ProfileSettingsDataObject` with `Auth0UserIdentity` and `Auth0UserMetadata`.
+- Registered `./observability` and `./feedback` subpath exports in `package.json`, `tsup.config.ts`, and `src/index.ts`.
+
 ## [1.8.0] - 2026-11-24
 
 ### Added
