@@ -1,6 +1,6 @@
 {
     "name": "@mailsense/types",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Official TypeScript constants, enums, interfaces, and DTO definitions for MailSense services",
     "type": "module",
     "private": false,
@@ -78,6 +78,16 @@
             "types": "./dist/ai/index.d.ts",
             "import": "./dist/ai/index.js",
             "require": "./dist/ai/index.cjs"
+        },
+        "./observability": {
+            "types": "./dist/observability/index.d.ts",
+            "import": "./dist/observability/index.js",
+            "require": "./dist/observability/index.cjs"
+        },
+        "./feedback": {
+            "types": "./dist/feedback/index.d.ts",
+            "import": "./dist/feedback/index.js",
+            "require": "./dist/feedback/index.cjs"
         }
     },
     "scripts": {

@@ -30,6 +30,7 @@ export interface SaveDraftRequestBody {
     subject: string;
     body: string;
     inReplyTo?: string;
+    attachments?: EmailAttachment[];
 }
 
 // Response payload when dispatching a draft

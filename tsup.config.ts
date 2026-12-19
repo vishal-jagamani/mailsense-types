@@ -15,6 +15,8 @@ export default defineConfig({
         'src/attachments/index.ts',
         'src/analytics/index.ts',
         'src/ai/index.ts',
+        'src/observability/index.ts',
+        'src/feedback/index.ts',
     ],
     format: ['cjs', 'esm'],
     dts: true,
